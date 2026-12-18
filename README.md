@@ -1,16 +1,15 @@
-## Hi there 👋
+# Yo, I'm Quartz300
 
-<!--
-**Quartz300/Quartz300** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Terminal dweller. Mobile developer.
 
-Here are some ideas to get you started:
+Hi everyone! I'm a data engineer. Writes Python. Never far from birdwatching. Learning Czech & Lithuanian. 🌱 ✨
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** OCaml, JavaScript, Python & FastAPI, Rust & WebAssembly, Kotlin, Go
+
+**Spoken languages:** Native English, learning Swedish
+
+**When I'm not coding:** Enjoys calligraphy and meditation. Weekends are for side projects and long walks.
+
+**Who am I:** Mobile developer · Dart.
+
+Cheers!
